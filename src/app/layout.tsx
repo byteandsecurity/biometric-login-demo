@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "@fontsource-variable/bricolage-grotesque/index.css";
 import "@fontsource/atkinson-hyperlegible/latin-400.css";
@@ -16,6 +17,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en">
       <body>
         {children}
+        <Analytics />
         <SpeedInsights />
       </body>
     </html>
